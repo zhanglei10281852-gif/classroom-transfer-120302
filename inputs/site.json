@@ -4,24 +4,28 @@
       "capacity": 42,
       "group": "ACX",
       "controlledKw": 8,
+      "holdingKw": 2,
       "conditioningS": 24
     },
     "H2": {
       "capacity": 38,
       "group": "ACX",
       "controlledKw": 7,
+      "holdingKw": 2,
       "conditioningS": 24
     },
     "M1": {
       "capacity": 25,
       "group": "ACY",
       "controlledKw": 5,
+      "holdingKw": 2,
       "conditioningS": 10
     },
     "M2": {
       "capacity": 22,
       "group": "ACZ",
       "controlledKw": 4,
+      "holdingKw": 2,
       "conditioningS": 10
     }
   },
