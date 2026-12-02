@@ -1,0 +1,181 @@
+{
+  "events": [
+    {
+      "receivedAt": 81,
+      "device": "H1-gate",
+      "type": "entry",
+      "payload": {
+        "id": "gate39",
+        "in": 23,
+        "out": 0,
+        "scene": "E1",
+        "blind": [
+          0,
+          3
+        ],
+        "at": 80
+      }
+    },
+    {
+      "receivedAt": 89,
+      "device": "H1-hvac",
+      "type": "applied",
+      "payload": {
+        "job": "p1",
+        "mode": "full",
+        "at": 87
+      }
+    },
+    {
+      "receivedAt": 115,
+      "device": "H2-hvac",
+      "type": "received",
+      "payload": {
+        "job": "p2",
+        "mode": "full",
+        "at": 114
+      }
+    },
+    {
+      "receivedAt": 128,
+      "device": "H1-air",
+      "type": "sample",
+      "payload": {
+        "from": 110,
+        "to": 125,
+        "co2": [
+          1170,
+          1270
+        ],
+        "tempC": [
+          24,
+          25
+        ]
+      }
+    },
+    {
+      "receivedAt": 134,
+      "device": "M1-air",
+      "type": "sample",
+      "payload": {
+        "from": 120,
+        "to": 132,
+        "co2": [
+          620,
+          690
+        ],
+        "tempC": [
+          22,
+          24
+        ]
+      }
+    },
+    {
+      "receivedAt": 136,
+      "device": "M2-air",
+      "type": "sample",
+      "payload": {
+        "from": 122,
+        "to": 135,
+        "co2": [
+          650,
+          730
+        ],
+        "tempC": [
+          23,
+          24
+        ]
+      }
+    },
+    {
+      "receivedAt": 145,
+      "device": "H1-gate",
+      "type": "entry",
+      "payload": {
+        "id": "gate41",
+        "in": 12,
+        "out": 0,
+        "scene": "E1",
+        "blind": [
+          0,
+          1
+        ],
+        "at": 142
+      }
+    },
+    {
+      "receivedAt": 153,
+      "device": "H1-hvac",
+      "type": "received",
+      "payload": {
+        "job": "p3",
+        "mode": "low",
+        "at": 152
+      }
+    },
+    {
+      "receivedAt": 157,
+      "device": "H1-air",
+      "type": "sample",
+      "payload": {
+        "from": 143,
+        "to": 156,
+        "co2": [
+          1280,
+          1360
+        ],
+        "tempC": [
+          25,
+          26
+        ]
+      }
+    },
+    {
+      "receivedAt": 171,
+      "device": "H1-hvac",
+      "type": "applied",
+      "payload": {
+        "job": "p3",
+        "mode": "low",
+        "at": 169,
+        "kw": 2
+      }
+    },
+    {
+      "receivedAt": 177,
+      "device": "M1-gate",
+      "type": "handover",
+      "payload": {
+        "scene": "E1",
+        "group": "a",
+        "count": 21,
+        "at": 175
+      }
+    },
+    {
+      "receivedAt": 179,
+      "device": "M2-gate",
+      "type": "handover",
+      "payload": {
+        "scene": "E1",
+        "group": "b",
+        "count": 15,
+        "at": 176
+      }
+    },
+    {
+      "receivedAt": 187,
+      "device": "H1-gate",
+      "type": "leave",
+      "payload": {
+        "scene": "E1",
+        "count": 35,
+        "blind": [
+          0,
+          1
+        ],
+        "at": 178
+      }
+    }
+  ]
+}

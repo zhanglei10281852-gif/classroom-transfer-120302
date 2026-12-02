@@ -1,0 +1,77 @@
+{
+  "rooms": {
+    "H1": {
+      "capacity": 42,
+      "group": "ACX",
+      "controlledKw": 8,
+      "conditioningS": 24
+    },
+    "H2": {
+      "capacity": 38,
+      "group": "ACX",
+      "controlledKw": 7,
+      "conditioningS": 24
+    },
+    "M1": {
+      "capacity": 25,
+      "group": "ACY",
+      "controlledKw": 5,
+      "conditioningS": 10
+    },
+    "M2": {
+      "capacity": 22,
+      "group": "ACZ",
+      "controlledKw": 4,
+      "conditioningS": 10
+    }
+  },
+  "power": {
+    "limitKw": 15,
+    "backgroundKw": 4,
+    "groups": {
+      "ACX": {
+        "parallelFull": 1
+      },
+      "ACY": {
+        "parallelFull": 1
+      },
+      "ACZ": {
+        "parallelFull": 1
+      }
+    }
+  },
+  "exams": {
+    "E1": {
+      "room": "H1",
+      "count": 36,
+      "earliest": 81,
+      "occupiedThrough": 305,
+      "requiredContinuousS": 135,
+      "maxExchangeS": 48,
+      "allowSplit": true
+    },
+    "E2": {
+      "room": "H2",
+      "count": 25,
+      "earliest": 176,
+      "occupiedThrough": 405,
+      "requiredContinuousS": 162,
+      "maxExchangeS": 54
+    }
+  },
+  "comfort": {
+    "co2MaxPpm": 1000,
+    "unsafeCo2Ppm": 1400,
+    "tempC": [
+      20,
+      26
+    ],
+    "stableS": 12
+  },
+  "walkSeconds": {
+    "H1:H2": 10,
+    "H1:M1": 16,
+    "H1:M2": 21,
+    "H2:M1": 14
+  }
+}
